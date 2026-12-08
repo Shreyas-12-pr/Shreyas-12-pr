@@ -10,7 +10,7 @@ My journey in technology started with curiosity about how things work and gradua
 
 Over time, I developed a strong interest in Artificial Intelligence, Cybersecurity, Cloud Computing, and Software Engineering. Beyond technology, I enjoy connecting with people, contributing to developer communities, and creating opportunities for collaborative learning and innovation.
 
-For me, technology is not just about writing code — it's about turning ideas into meaningful solutions, bringing people together, and creating a lasting impact.
+For me, technology is not just about writing code - it's about turning ideas into meaningful solutions, bringing people together, and creating a lasting impact.
 
 ## 🌐 Socials
 
