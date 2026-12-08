@@ -6,18 +6,11 @@
 
 # Hey 👋, I'm Shreyas P R
 
-**Student | Community Builder | Tech Enthusiast**
+My journey in technology started with curiosity about how things work and gradually evolved into a passion for building, experimenting, and solving real-world problems.
 
-I'm passionate about building communities, exploring technology, and creating opportunities for people to learn, connect, and grow together.
+Over time, I developed a strong interest in Artificial Intelligence, Cybersecurity, Cloud Computing, and Software Engineering. Beyond technology, I enjoy connecting with people, contributing to developer communities, and creating opportunities for collaborative learning and innovation.
 
-- 🚀 Organizing and volunteering at tech events
-- 💻 Building projects and experimenting with new ideas
-- 🤝 Connecting people, communities, and opportunities
-- 📚 Continuously learning and sharing knowledge
-
-I believe that impactful technology comes from a combination of great ideas, strong execution, and collaborative communities.
-
-Always open to collaborations, interesting projects, and meaningful conversations.
+For me, technology is not just about writing code — it's about turning ideas into meaningful solutions, bringing people together, and creating a lasting impact.
 
 ## 🌐 Socials
 
